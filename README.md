@@ -59,6 +59,7 @@
 ### 环境要求
 
 - **Node.js**: >= 18.0.0（推荐使用18）
+- **推荐使用pnpm**
 
 ### 安装依赖
 
@@ -245,7 +246,3 @@ export default defineConfig({
 ## 📄 开源协议
 
 [MIT](LICENSE)
-
----
-
-**Nodejs使用18**
