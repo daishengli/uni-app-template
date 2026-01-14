@@ -10,5 +10,10 @@
   },
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit"
+  },
+  "files.associations": {
+    "**/pages.json": "jsonc",
+    "**/manifest.json": "jsonc",
+    "**/uni_modules/**/*.json": "jsonc"
   }
 }
